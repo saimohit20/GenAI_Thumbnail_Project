@@ -1,0 +1,30 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+*.egg-info/
+
+# Qdrant vector store (rebuilt automatically on first run)
+qdrant_data/
+
+# Generated outputs
+outputs/
+
+# Test images
+test_thumbnail.png
+
+# Course-specific files
+course.md
+
+# Claude Code
+.claude/
+
+# macOS
+.DS_Store

@@ -1,0 +1,22 @@
+# LLM & Agents
+langchain
+langchain-google-genai
+langchain-ollama
+langgraph
+
+# RAG
+qdrant-client
+sentence-transformers
+
+# Structured Output
+pydantic
+
+# Image Generation
+requests
+Pillow
+
+# UI
+streamlit
+
+# Utilities
+python-dotenv
