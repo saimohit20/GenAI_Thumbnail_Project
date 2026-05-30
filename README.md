@@ -18,6 +18,7 @@ A multi-agent AI pipeline that generates YouTube thumbnails from a video descrip
 
 ---
 
+
 ## Prerequisites
 
 Install these before setting up the project:

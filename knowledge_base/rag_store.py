@@ -90,3 +90,4 @@ if __name__ == "__main__":
     patterns = retrieve(query)
     for i, p in enumerate(patterns, 1):
         print(f"{i}. {p}")
+

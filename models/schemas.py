@@ -15,6 +15,7 @@ class ThumbnailStyle(str, Enum):
     PROFESSIONAL = "Professional"
 
 
+
 # ── 1. User Input ──────────────────────────────────────────────────────────
 # What the user provides at the start
 

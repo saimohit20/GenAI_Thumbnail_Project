@@ -5,6 +5,7 @@ from models.schemas import ThumbnailStyle
 #   design    → visual/layout direction for Design Agent
 #   sd_prompt → SD keywords for Prompt Agent
 
+
 STYLE_GUIDE = {
     ThumbnailStyle.BOLD: {
         "title":     "Short, punchy, maximum 4 words. Powerful and direct.",

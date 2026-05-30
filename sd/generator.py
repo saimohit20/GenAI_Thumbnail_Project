@@ -16,6 +16,7 @@ OUTPUT_DIR = Path(__file__).parent.parent / "outputs"
 OUTPUT_DIR.mkdir(exist_ok=True)
 
 
+
 def generate_thumbnail(positive_prompt: str, negative_prompt: str) -> Path:
     """
     Send a prompt to AUTOMATIC1111 Stable Diffusion API.

@@ -20,3 +20,4 @@ streamlit
 
 # Utilities
 python-dotenv
+

@@ -11,6 +11,7 @@ from langchain_ollama import ChatOllama
 load_dotenv()
 
 
+
 def get_llm(structured_output=None, temperature: float = 0.7):
     """
     Returns Gemini as the primary LLM.
