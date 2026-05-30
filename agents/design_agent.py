@@ -16,6 +16,8 @@ propose a detailed visual design brief for the thumbnail.
 Be specific about colors, layout, fonts, background, and subject positioning."""
 
 
+
+
 def _propose_design(
     video_description: str,
     style: ThumbnailStyle,
