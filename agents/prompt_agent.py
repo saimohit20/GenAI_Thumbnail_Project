@@ -4,54 +4,57 @@ from pathlib import Path
 sys.path.append(str(Path(__file__).parent.parent))
 
 from langchain_core.messages import SystemMessage, HumanMessage
-from models import DesignBrief, FinalTitle, RAGResult, SDPrompt
-from models.schemas import ThumbnailStyle
+from models import FinalTitle, RAGResult, SDPrompt, VisionAnalysis
+from models.schemas import ThumbnailDesign
 from utils.llm import get_llm
-from utils.styles import get_style_guide
 
 
 SYSTEM_PROMPT = """You are an expert at writing Stable Diffusion prompts for YouTube thumbnails.
 
-Your job is to translate a human-readable design brief into an optimized Stable Diffusion prompt.
+Translate the thumbnail design brief into an optimized Stable Diffusion prompt.
 
 Rules:
-- Positive prompt: comma-separated SD keywords, technical quality tags, style descriptors
-- Negative prompt: things to avoid (blurry, text, watermark, bad anatomy, low quality, etc.)
-- Do NOT include actual title text in the prompt — SD cannot render readable text well
+- Positive prompt: comma-separated SD keywords, visual descriptors, quality tags
+- Include the title text in the prompt using: text "{title}", bold font, positioned as specified
+- Negative prompt: things to avoid (blurry, bad anatomy, low quality, ugly, deformed)
 - Keep positive prompt under 100 words
 """
 
 
 def run_prompt_agent(
+    video_description: str,
     title: FinalTitle,
-    design: DesignBrief,
+    design: ThumbnailDesign,
     rag: RAGResult,
-    style: ThumbnailStyle,
+    vision: VisionAnalysis,
 ) -> SDPrompt:
-    """
-    Translate the approved design brief into a Stable Diffusion prompt.
-    Returns SDPrompt with positive and negative prompts.
-    """
+
     llm = get_llm(structured_output=SDPrompt, temperature=0.5)
-    style_guide = get_style_guide(style)
 
-    user_message = f"""Approved title (for context only, do not include in prompt): {title.title}
+    user_message = f"""Video description: {video_description}
 
-Design brief:
-- Background: {design.background}
-- Color palette: {design.color_palette}
-- Layout: {design.layout}
-- Font style: {design.font_style}
-- Emotion: {design.emotion}
-- Subject: {design.subject}
+Approved title (include this text in the image): {title.title}
 
-Style: {style.value}
-SD keywords for this style: {style_guide['sd_prompt']}
+Thumbnail design:
+- Description  : {design.description}
+- Background   : {design.background}
+- Title font   : {design.title_font}
+- Title position: {design.title_position}
+- Theme        : {design.theme}
 
-Retrieved SD prompt patterns (use these as inspiration):
-{chr(10).join(f'- {p}' for p in rag.retrieved_patterns)}
+Reference thumbnail analysis:
+- Colors  : {vision.colors}
+- Layout  : {vision.layout}
+- Emotion : {vision.emotion}
+- Objects : {vision.objects}
 
-Now write the final Stable Diffusion positive and negative prompts.
+Retrieved design examples (use as visual inspiration):
+{chr(10).join(
+    f"- {e.description} | mood: {e.mood} | composition: {e.composition} | colors: {e.color_tone}"
+    for e in rag.retrieved_patterns
+)}
+
+Now write the Stable Diffusion positive and negative prompts.
 """
 
     messages = [
@@ -59,43 +62,13 @@ Now write the final Stable Diffusion positive and negative prompts.
         HumanMessage(content=user_message),
     ]
 
-    return llm.invoke(messages)
+    result = llm.invoke(messages)
 
+    print("\n" + "="*60)
+    print("DEBUG — SD Prompt")
+    print("="*60)
+    print(f"POSITIVE:\n{result.positive}")
+    print(f"\nNEGATIVE:\n{result.negative}")
+    print("="*60 + "\n")
 
-# ── Quick test ─────────────────────────────────────────────────────────────
-
-if __name__ == "__main__":
-    from models import VisionAnalysis, SummaryReport
-
-    style = ThumbnailStyle.VIBRANT
-
-    dummy_title = FinalTitle(title="One Day at Eibsee")
-
-    dummy_design = DesignBrief(
-        background="Golden hour sky with mountain silhouette in the background",
-        color_palette="Deep blue, warm gold, crisp white",
-        layout="Person standing center-right, title text area on left",
-        font_style="Clean white bold text, minimal shadow",
-        emotion="Peaceful, adventurous, inspiring",
-        subject="Young person standing at lakeside with arms open wide, looking at mountains",
-    )
-
-    dummy_rag = RAGResult(
-        retrieved_patterns=[
-            "aerial drone shot perspective, exotic location, warm tones, sense of adventure",
-            "dramatic wide landscape, golden hour lighting, vivid saturated colors",
-            "candid travel moment, authentic emotion, beautiful natural background",
-        ]
-    )
-
-    result = run_prompt_agent(
-        title=dummy_title,
-        design=dummy_design,
-        rag=dummy_rag,
-        style=style,
-    )
-
-    print("POSITIVE PROMPT:")
-    print(result.positive)
-    print("\nNEGATIVE PROMPT:")
-    print(result.negative)
+    return result

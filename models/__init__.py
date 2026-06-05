@@ -5,6 +5,6 @@ from .schemas import (
     SummaryReport,
     TitleProposal,
     FinalTitle,
-    DesignBrief,
+    ThumbnailDesign,
     SDPrompt,
 )

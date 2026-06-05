@@ -1,0 +1,729 @@
+[
+  {
+    "niche": "travel",
+    "sub_niche": "outdoor-adventure",
+    "mood": "adventurous",
+    "composition": "wide-landscape",
+    "color_tone": "warm-golden",
+    "ctr_signal": "high",
+    "pattern": "dramatic wide landscape shot, golden hour sunlight, person silhouetted against vast mountain range, vivid warm saturation, sense of scale and adventure, cinematic widescreen"
+  },
+  {
+    "niche": "travel",
+    "sub_niche": "luxury-travel",
+    "mood": "aspirational",
+    "composition": "subject-centered",
+    "color_tone": "cool-elegant",
+    "ctr_signal": "high",
+    "pattern": "luxury resort poolside, person in elegant attire, infinity pool overlooking ocean, cool teal water tones, cinematic lens flare, aspirational lifestyle aesthetic, soft bokeh background"
+  },
+  {
+    "niche": "travel",
+    "sub_niche": "budget-travel",
+    "mood": "curious",
+    "composition": "face-dominant",
+    "color_tone": "vibrant-mixed",
+    "ctr_signal": "medium",
+    "pattern": "traveler with surprised expression in exotic colorful market, face taking 60 percent of frame, bright saturated street colors, authentic candid energy, real cultural atmosphere"
+  },
+  {
+    "niche": "travel",
+    "sub_niche": "city-exploration",
+    "mood": "excited",
+    "composition": "street-level",
+    "color_tone": "warm-urban",
+    "ctr_signal": "medium",
+    "pattern": "neon-lit city street at night, person walking toward camera, vibrant urban glow, shallow depth of field, bokeh city lights, dynamic street photography feel, warm urban tones"
+  },
+  {
+    "niche": "travel",
+    "sub_niche": "solo-travel",
+    "mood": "introspective",
+    "composition": "rule-of-thirds",
+    "color_tone": "muted-natural",
+    "ctr_signal": "medium",
+    "pattern": "solo traveler sitting on cliff edge, vast ocean horizon behind, muted earthy tones, person off-center rule of thirds, contemplative peaceful mood, natural backlit light"
+  },
+  {
+    "niche": "travel",
+    "sub_niche": "beach-tropical",
+    "mood": "joyful",
+    "composition": "wide-landscape",
+    "color_tone": "turquoise-warm",
+    "ctr_signal": "high",
+    "pattern": "crystal turquoise water, pristine white sand beach, person jumping mid-air in joy, bright saturated tropical colors, aerial perspective, paradise energy, vibrant cyan and white tones"
+  },
+  {
+    "niche": "travel",
+    "sub_niche": "backpacking",
+    "mood": "authentic",
+    "composition": "candid-moment",
+    "color_tone": "earthy-natural",
+    "ctr_signal": "medium",
+    "pattern": "backpacker with heavy pack on mountain trail, authentic effort expression, earthy green and brown tones, natural forest backdrop, genuine documentary feel, raw unfiltered travel"
+  },
+  {
+    "niche": "travel",
+    "sub_niche": "aerial-drone",
+    "mood": "awe-inspiring",
+    "composition": "overhead-aerial",
+    "color_tone": "vivid-saturated",
+    "ctr_signal": "high",
+    "pattern": "stunning aerial drone shot, winding road through colorful autumn forest, bird's eye perspective showing grand scale, vivid oversaturated landscape, cinematic color grade, sweeping vista"
+  },
+  {
+    "niche": "travel",
+    "sub_niche": "food-travel",
+    "mood": "curious",
+    "composition": "product-close-up",
+    "color_tone": "warm-golden",
+    "ctr_signal": "medium",
+    "pattern": "close-up of exotic local street food, steam gently rising, warm golden lighting, vendor hands in motion, shallow depth of field, rich appetizing food colors, cultural street atmosphere"
+  },
+  {
+    "niche": "travel",
+    "sub_niche": "cultural-immersion",
+    "mood": "curious",
+    "composition": "candid-moment",
+    "color_tone": "warm-rich",
+    "ctr_signal": "medium",
+    "pattern": "vibrant cultural festival scene, colorful traditional costumes, crowd energy in background, warm rich cultural colors, person in foreground with authentic smile, documentary storytelling feel"
+  },
+
+  {
+    "niche": "gaming",
+    "sub_niche": "fps-shooter",
+    "mood": "intense",
+    "composition": "face-dominant",
+    "color_tone": "dark-neon",
+    "ctr_signal": "high",
+    "pattern": "intense gamer face reaction, wide eyes and clenched jaw, dark moody background, RGB keyboard glow illuminating face, neon blue and red accent lighting, high tension atmosphere"
+  },
+  {
+    "niche": "gaming",
+    "sub_niche": "gaming-montage",
+    "mood": "excited",
+    "composition": "action-dynamic",
+    "color_tone": "dark-vibrant",
+    "ctr_signal": "high",
+    "pattern": "explosive game action scene, motion blur on character movement, bright neon particle effects, dark background with vibrant color pops, cinematic widescreen composition, high energy chaos"
+  },
+  {
+    "niche": "gaming",
+    "sub_niche": "game-review",
+    "mood": "curious",
+    "composition": "split-panel",
+    "color_tone": "cool-dark",
+    "ctr_signal": "medium",
+    "pattern": "split panel design, game cover art on left side, reviewer face on right with thoughtful expression, cool dark color scheme, clean dividing line, professional gaming review aesthetic"
+  },
+  {
+    "niche": "gaming",
+    "sub_niche": "speedrun",
+    "mood": "intense",
+    "composition": "action-dynamic",
+    "color_tone": "dark-neon",
+    "ctr_signal": "high",
+    "pattern": "speedrunner at keyboard with intense laser focus expression, timer overlay visual element, fast motion blur effect, dark room with neon monitor glow, extreme concentration and urgency"
+  },
+  {
+    "niche": "gaming",
+    "sub_niche": "rage-reaction",
+    "mood": "shocked",
+    "composition": "face-dominant",
+    "color_tone": "dark-colorful",
+    "ctr_signal": "high",
+    "pattern": "gamer with exaggerated shocked rage expression, mouth wide open, hands on head, dark background with bold color explosion behind subject, bright face lighting, comedic outrage energy"
+  },
+  {
+    "niche": "gaming",
+    "sub_niche": "rpg-exploration",
+    "mood": "mysterious",
+    "composition": "wide-landscape",
+    "color_tone": "dark-fantasy",
+    "ctr_signal": "medium",
+    "pattern": "epic fantasy game landscape, dramatic dark sky with magical lighting effects, player character small in vast environment, deep purple and gold fantasy color palette, cinematic in-game screenshot"
+  },
+  {
+    "niche": "gaming",
+    "sub_niche": "multiplayer-clutch",
+    "mood": "triumphant",
+    "composition": "action-dynamic",
+    "color_tone": "dark-neon",
+    "ctr_signal": "high",
+    "pattern": "triumphant victory moment, fist pump gesture, neon green and gold win screen colors, dark atmospheric background, high contrast dramatic lighting, esports arena celebration energy"
+  },
+  {
+    "niche": "gaming",
+    "sub_niche": "horror-game",
+    "mood": "fearful",
+    "composition": "face-dominant",
+    "color_tone": "dark-eerie",
+    "ctr_signal": "high",
+    "pattern": "terrified gamer face with hands covering mouth, jump scare expression, extremely dark background with single eerie green glow, high contrast face lighting, genuine fear and shock"
+  },
+  {
+    "niche": "gaming",
+    "sub_niche": "mobile-gaming",
+    "mood": "casual",
+    "composition": "product-close-up",
+    "color_tone": "vibrant-bright",
+    "ctr_signal": "medium",
+    "pattern": "hands holding smartphone with colorful game on screen, bright cheerful background, casual friendly aesthetic, clear game interface visible, approachable energetic lighting, fun mobile vibe"
+  },
+  {
+    "niche": "gaming",
+    "sub_niche": "esports-tournament",
+    "mood": "competitive",
+    "composition": "split-panel",
+    "color_tone": "dark-neon",
+    "ctr_signal": "medium",
+    "pattern": "side by side player face-off composition, two competitor portraits, bold team colors on each side, dark center divider, esports arena dramatic lighting, high stakes tournament atmosphere"
+  },
+
+  {
+    "niche": "education",
+    "sub_niche": "how-to-guide",
+    "mood": "confident",
+    "composition": "presenter-facing",
+    "color_tone": "clean-minimal",
+    "ctr_signal": "high",
+    "pattern": "presenter looking directly into camera, clean white or light blue background, confident open body language, professional soft lighting, minimal visual distractions, clear direct subject focus"
+  },
+  {
+    "niche": "education",
+    "sub_niche": "concept-explainer",
+    "mood": "curious",
+    "composition": "split-panel",
+    "color_tone": "bright-clean",
+    "ctr_signal": "high",
+    "pattern": "concept illustration on one side, presenter pointing to it from other side, bright clean colors, clear visual hierarchy, infographic style elements, educational clarity, light background"
+  },
+  {
+    "niche": "education",
+    "sub_niche": "beginner-tutorial",
+    "mood": "approachable",
+    "composition": "presenter-facing",
+    "color_tone": "warm-friendly",
+    "ctr_signal": "medium",
+    "pattern": "friendly smiling presenter, warm soft background lighting, approachable open body language, pastel warm tones, beginner-friendly welcoming energy, simple and clear visual composition"
+  },
+  {
+    "niche": "education",
+    "sub_niche": "quick-tips",
+    "mood": "excited",
+    "composition": "text-dominant",
+    "color_tone": "vibrant-yellow",
+    "ctr_signal": "high",
+    "pattern": "bold yellow background with high contrast dark text, presenter in corner with excited pointing gesture, numbered visual elements, high energy layout, quick scannable design, urgency and value"
+  },
+  {
+    "niche": "education",
+    "sub_niche": "deep-dive",
+    "mood": "authoritative",
+    "composition": "presenter-facing",
+    "color_tone": "clean-professional",
+    "ctr_signal": "medium",
+    "pattern": "presenter with serious authoritative expression, dark professional background, dramatic side lighting for depth, bookshelf or clean office visible, credibility and expertise visual signal"
+  },
+  {
+    "niche": "education",
+    "sub_niche": "common-mistakes",
+    "mood": "shocked",
+    "composition": "face-dominant",
+    "color_tone": "bold-red",
+    "ctr_signal": "high",
+    "pattern": "presenter with dramatic shocked or concerned expression, bold red warning color accents, face taking majority of frame, error symbol or X mark visual element, urgency and importance conveyed"
+  },
+  {
+    "niche": "education",
+    "sub_niche": "before-after",
+    "mood": "curious",
+    "composition": "before-after-split",
+    "color_tone": "high-contrast",
+    "ctr_signal": "high",
+    "pattern": "clean split panel showing dramatic transformation, strong visual contrast between two states, clear left and right divide, before state muted tones, after state vibrant, bold visual difference"
+  },
+  {
+    "niche": "education",
+    "sub_niche": "study-productivity",
+    "mood": "focused",
+    "composition": "rule-of-thirds",
+    "color_tone": "calm-blue",
+    "ctr_signal": "medium",
+    "pattern": "clean desk study setup, organized stationery and books, calm cool blue tones, soft natural window light, aspirational productive aesthetic, minimal distractions, focused tranquil energy"
+  },
+  {
+    "niche": "education",
+    "sub_niche": "language-learning",
+    "mood": "joyful",
+    "composition": "presenter-facing",
+    "color_tone": "warm-friendly",
+    "ctr_signal": "medium",
+    "pattern": "enthusiastic presenter with welcoming smile, flag or cultural element visible in background, warm vibrant colors, open expressive body language, international friendly visual tone"
+  },
+  {
+    "niche": "education",
+    "sub_niche": "science-explainer",
+    "mood": "curious",
+    "composition": "diagram-overlay",
+    "color_tone": "clean-bright",
+    "ctr_signal": "medium",
+    "pattern": "bright clean background with colorful scientific diagram overlay, presenter engaged with visual element, clear educational aesthetic, bold accent colors on white, approachable science feel"
+  },
+
+  {
+    "niche": "tech",
+    "sub_niche": "product-review",
+    "mood": "authoritative",
+    "composition": "product-hero",
+    "color_tone": "clean-minimal",
+    "ctr_signal": "high",
+    "pattern": "premium product centered on clean white or grey background, professional studio lighting, sharp focus on product details, minimal composition, high-end commercial photography aesthetic"
+  },
+  {
+    "niche": "tech",
+    "sub_niche": "unboxing",
+    "mood": "excited",
+    "composition": "face-plus-product",
+    "color_tone": "bright-clean",
+    "ctr_signal": "high",
+    "pattern": "excited presenter holding product from open box, bright cheerful background, genuine surprise expression, product clearly visible and prominent, clean bright lighting, energetic unboxing atmosphere"
+  },
+  {
+    "niche": "tech",
+    "sub_niche": "tech-comparison",
+    "mood": "curious",
+    "composition": "split-panel",
+    "color_tone": "cool-grey",
+    "ctr_signal": "high",
+    "pattern": "clean split panel with two products side by side, cool grey and silver tones, equal composition balance, VS text divider element, professional clean background, analytical comparison visual"
+  },
+  {
+    "niche": "tech",
+    "sub_niche": "future-tech",
+    "mood": "awe-inspiring",
+    "composition": "futuristic-interface",
+    "color_tone": "dark-neon-blue",
+    "ctr_signal": "high",
+    "pattern": "dark background with holographic interface elements, neon blue glowing tech visuals, futuristic aesthetic, presenter in dramatic blue light, sleek modern visual language, innovation and wonder"
+  },
+  {
+    "niche": "tech",
+    "sub_niche": "budget-vs-premium",
+    "mood": "curious",
+    "composition": "side-by-side",
+    "color_tone": "high-contrast",
+    "ctr_signal": "high",
+    "pattern": "side by side budget and premium product, dollar sign or price visual element, clear cost contrast, high contrast composition, clean comparison layout, consumer decision visual language"
+  },
+  {
+    "niche": "tech",
+    "sub_niche": "setup-tour",
+    "mood": "aspirational",
+    "composition": "wide-room",
+    "color_tone": "cool-clean",
+    "ctr_signal": "medium",
+    "pattern": "wide shot of impressive tech workspace, multiple monitors visible, clean cable management, cool blue and white RGB lighting, aspirational desk setup aesthetic, organized and premium feel"
+  },
+  {
+    "niche": "tech",
+    "sub_niche": "app-tutorial",
+    "mood": "focused",
+    "composition": "screen-close-up",
+    "color_tone": "bright-minimal",
+    "ctr_signal": "medium",
+    "pattern": "close-up of phone or laptop screen showing app interface, clean bright display, hand interacting with screen, minimal distraction background, clear focus on UI elements, instructional visual clarity"
+  },
+  {
+    "niche": "tech",
+    "sub_niche": "phone-review",
+    "mood": "confident",
+    "composition": "product-hero",
+    "color_tone": "clean-white",
+    "ctr_signal": "high",
+    "pattern": "flagship smartphone on pure white background, elegant minimalist composition, glass and metal texture detail, soft reflective surface highlight, premium commercial aesthetic, sharp and clean"
+  },
+  {
+    "niche": "tech",
+    "sub_niche": "ai-ml-topic",
+    "mood": "curious",
+    "composition": "abstract-visual",
+    "color_tone": "cool-blue",
+    "ctr_signal": "medium",
+    "pattern": "abstract neural network or data visualization, cool blue glowing nodes and connections, dark background, futuristic digital aesthetic, presenter silhouetted against visualization, technology wonder"
+  },
+  {
+    "niche": "tech",
+    "sub_niche": "security-privacy",
+    "mood": "concerned",
+    "composition": "face-dominant",
+    "color_tone": "dark-red",
+    "ctr_signal": "medium",
+    "pattern": "presenter with serious concerned expression, dark red accent lighting, padlock or warning symbol visible, ominous dark background, urgency and importance visual language, danger and trust signals"
+  },
+
+  {
+    "niche": "fitness",
+    "sub_niche": "workout-tutorial",
+    "mood": "motivated",
+    "composition": "athlete-action",
+    "color_tone": "high-contrast-gym",
+    "ctr_signal": "high",
+    "pattern": "athletic person in powerful exercise pose, dramatic gym lighting from below, sweat and effort clearly visible, high contrast shadow and highlight, motivational raw energy, strong physique prominent"
+  },
+  {
+    "niche": "fitness",
+    "sub_niche": "body-transformation",
+    "mood": "shocked",
+    "composition": "before-after-split",
+    "color_tone": "warm-contrast",
+    "ctr_signal": "high",
+    "pattern": "dramatic split panel body transformation, strong visual contrast between before and after states, warm lighting on after state, authentic real person, emotional authenticity, real results visual"
+  },
+  {
+    "niche": "fitness",
+    "sub_niche": "sports-highlight",
+    "mood": "excited",
+    "composition": "action-dynamic",
+    "color_tone": "vibrant-saturated",
+    "ctr_signal": "high",
+    "pattern": "athlete in peak action moment, motion blur conveying speed and power, vibrant saturated sports colors, stadium or outdoor background, triumphant or peak effort expression, dynamic composition"
+  },
+  {
+    "niche": "fitness",
+    "sub_niche": "diet-nutrition",
+    "mood": "curious",
+    "composition": "food-product",
+    "color_tone": "clean-bright",
+    "ctr_signal": "medium",
+    "pattern": "healthy food arranged on clean surface, bright natural lighting, fresh green and colorful produce visible, clean minimal background, nutrition product placement, fresh healthy visual language"
+  },
+  {
+    "niche": "fitness",
+    "sub_niche": "morning-routine",
+    "mood": "energetic",
+    "composition": "presenter-facing",
+    "color_tone": "warm-bright",
+    "ctr_signal": "medium",
+    "pattern": "presenter with energetic morning expression, warm sunrise golden tones, bright fresh lighting, athletic wear visible, kitchen or bright room background, positive start-of-day energy, approachable wellness"
+  },
+  {
+    "niche": "fitness",
+    "sub_niche": "weight-loss-journey",
+    "mood": "emotional",
+    "composition": "face-dominant",
+    "color_tone": "warm-authentic",
+    "ctr_signal": "high",
+    "pattern": "authentic emotional face expression, genuine before or journey moment, warm empathetic soft lighting, real person authentic energy, no heavy styling, relatable and inspiring emotional connection"
+  },
+  {
+    "niche": "fitness",
+    "sub_niche": "muscle-building",
+    "mood": "intense",
+    "composition": "close-up-physique",
+    "color_tone": "dramatic-shadow",
+    "ctr_signal": "high",
+    "pattern": "close-up of muscular physique in dramatic side lighting, strong shadow definition on muscle groups, dark moody gym background, intense determined expression, peak physical achievement, aspirational body visual"
+  },
+  {
+    "niche": "fitness",
+    "sub_niche": "yoga-mindfulness",
+    "mood": "calm",
+    "composition": "wide-minimal",
+    "color_tone": "soft-warm",
+    "ctr_signal": "medium",
+    "pattern": "person in graceful yoga pose, soft warm natural light, minimal clean background, peaceful serene expression, nature or studio setting, calm pastel warm tones, tranquil and balanced energy"
+  },
+  {
+    "niche": "fitness",
+    "sub_niche": "running-marathon",
+    "mood": "determined",
+    "composition": "action-outdoor",
+    "color_tone": "vibrant-outdoor",
+    "ctr_signal": "medium",
+    "pattern": "runner in motion on scenic outdoor route, determination visible on face, bright natural outdoor colors, motion blur on legs, energetic natural lighting, achievement and endurance visual storytelling"
+  },
+  {
+    "niche": "fitness",
+    "sub_niche": "sports-gear-review",
+    "mood": "confident",
+    "composition": "product-action",
+    "color_tone": "vibrant-sport",
+    "ctr_signal": "medium",
+    "pattern": "sports equipment in active use context, athlete using product dynamically, vibrant brand colors, clean outdoor or studio setting, product performance aesthetic, active and confident visual language"
+  },
+
+  {
+    "niche": "cooking",
+    "sub_niche": "recipe-tutorial",
+    "mood": "appetizing",
+    "composition": "food-hero",
+    "color_tone": "warm-golden",
+    "ctr_signal": "high",
+    "pattern": "finished dish as hero shot, warm golden hour style lighting, steam gently rising from food, rich appetizing colors, shallow depth of field on food, magazine-quality food photography aesthetic"
+  },
+  {
+    "niche": "cooking",
+    "sub_niche": "quick-meal",
+    "mood": "curious",
+    "composition": "food-close-up",
+    "color_tone": "vibrant-fresh",
+    "ctr_signal": "high",
+    "pattern": "extreme close-up of colorful fresh ingredients, vibrant natural food colors, dynamic chopping or prep motion blur, energetic kitchen atmosphere, fresh and appetizing visual energy, action cooking"
+  },
+  {
+    "niche": "cooking",
+    "sub_niche": "restaurant-review",
+    "mood": "excited",
+    "composition": "face-plus-food",
+    "color_tone": "warm-rich",
+    "ctr_signal": "medium",
+    "pattern": "excited reviewer face next to beautifully plated dish, warm restaurant ambiance lighting, rich warm color tones, genuine reaction expression to food, elegant dining atmosphere, food and emotion composition"
+  },
+  {
+    "niche": "cooking",
+    "sub_niche": "baking",
+    "mood": "joyful",
+    "composition": "hands-in-action",
+    "color_tone": "warm-cozy",
+    "ctr_signal": "medium",
+    "pattern": "flour-dusted hands kneading dough, rustic wooden surface, warm cozy kitchen background, soft golden natural light, home baking nostalgia, warm cream and brown tones, comforting atmosphere"
+  },
+  {
+    "niche": "cooking",
+    "sub_niche": "healthy-eating",
+    "mood": "fresh",
+    "composition": "overhead-flat-lay",
+    "color_tone": "clean-green",
+    "ctr_signal": "medium",
+    "pattern": "perfect overhead flat lay of colorful healthy ingredients, clean white or wooden surface, fresh greens and bright vegetables, organized aesthetic composition, clean eating lifestyle visual language"
+  },
+  {
+    "niche": "cooking",
+    "sub_niche": "food-challenge",
+    "mood": "shocked",
+    "composition": "face-dominant",
+    "color_tone": "bold-colorful",
+    "ctr_signal": "high",
+    "pattern": "extreme shocked face expression while eating challenge food, colorful bold background, mouth wide open or eyes wide, exaggerated reaction, high energy comedy visual, bright saturated colors"
+  },
+  {
+    "niche": "cooking",
+    "sub_niche": "street-food",
+    "mood": "adventurous",
+    "composition": "candid-outdoor",
+    "color_tone": "vibrant-urban",
+    "ctr_signal": "medium",
+    "pattern": "street food vendor in action, exotic outdoor market atmosphere, vibrant cultural colors, steam and active cooking energy, authentic candid feel, rich cultural food visual storytelling"
+  },
+  {
+    "niche": "cooking",
+    "sub_niche": "meal-prep",
+    "mood": "organized",
+    "composition": "overhead-flat-lay",
+    "color_tone": "clean-minimal",
+    "ctr_signal": "medium",
+    "pattern": "organized meal prep containers in clean grid layout, overhead perspective, clean minimal aesthetic, consistent color-coded food portions, productive and organized visual, lifestyle efficiency feel"
+  },
+  {
+    "niche": "cooking",
+    "sub_niche": "comfort-food",
+    "mood": "nostalgic",
+    "composition": "food-close-up",
+    "color_tone": "warm-golden",
+    "ctr_signal": "high",
+    "pattern": "ultra close-up of melting cheese or rich sauce dripping, extreme warmth and richness in lighting, golden brown tones, steam and texture detail prominent, cozy indulgent visual, emotional food nostalgia"
+  },
+  {
+    "niche": "cooking",
+    "sub_niche": "international-cuisine",
+    "mood": "curious",
+    "composition": "food-hero",
+    "color_tone": "rich-vibrant",
+    "ctr_signal": "medium",
+    "pattern": "exotic international dish beautifully presented, rich cultural color palette, authentic cultural serving ware and context, warm dramatic lighting, world cuisine visual storytelling, cultural immersion through food"
+  },
+
+  {
+    "niche": "finance",
+    "sub_niche": "investing-basics",
+    "mood": "confident",
+    "composition": "presenter-facing",
+    "color_tone": "professional-blue",
+    "ctr_signal": "high",
+    "pattern": "confident presenter in business casual attire, clean corporate blue background, professional soft lighting, trustworthy direct eye contact, financial chart subtly visible in background, authoritative credibility"
+  },
+  {
+    "niche": "finance",
+    "sub_niche": "make-money-online",
+    "mood": "excited",
+    "composition": "face-dominant",
+    "color_tone": "bold-gold-green",
+    "ctr_signal": "high",
+    "pattern": "excited presenter with wide eyes and big smile, bold green money tones with gold accents, dollar sign visual elements, energetic expression, success and opportunity visual language, high contrast bold"
+  },
+  {
+    "niche": "finance",
+    "sub_niche": "budgeting",
+    "mood": "concerned",
+    "composition": "face-dominant",
+    "color_tone": "clean-serious",
+    "ctr_signal": "medium",
+    "pattern": "presenter with serious thoughtful expression, clean professional background, calm blue and grey tones, graphs or calculator visible as elements, practical problem-solving visual language, grounded and relatable"
+  },
+  {
+    "niche": "finance",
+    "sub_niche": "passive-income",
+    "mood": "aspirational",
+    "composition": "lifestyle-luxury",
+    "color_tone": "warm-gold",
+    "ctr_signal": "high",
+    "pattern": "aspirational lifestyle scene, laptop on beach or luxury setting, warm golden tones, freedom lifestyle visual, travel and financial freedom symbols, aspirational wealth visual storytelling"
+  },
+  {
+    "niche": "finance",
+    "sub_niche": "stock-market",
+    "mood": "curious",
+    "composition": "chart-overlay",
+    "color_tone": "professional-dark",
+    "ctr_signal": "medium",
+    "pattern": "dynamic stock chart overlay on dark background, presenter analyzing with pointer, green and red financial indicator colors, professional trading desk aesthetic, data-driven analytical visual language"
+  },
+  {
+    "niche": "finance",
+    "sub_niche": "side-hustle",
+    "mood": "motivated",
+    "composition": "presenter-facing",
+    "color_tone": "vibrant-energetic",
+    "ctr_signal": "high",
+    "pattern": "energetic presenter with motivated expression, bright vibrant background energy, casual entrepreneur aesthetic, laptop or product visible, approachable success visual, relatable ambition and hustle energy"
+  },
+  {
+    "niche": "finance",
+    "sub_niche": "crypto",
+    "mood": "excited",
+    "composition": "chart-dynamic",
+    "color_tone": "dark-neon-green",
+    "ctr_signal": "medium",
+    "pattern": "cryptocurrency chart with neon green upward movement, dark dramatic background, bitcoin or crypto symbols, dramatic green light casting on presenter face, high stakes digital finance aesthetic"
+  },
+  {
+    "niche": "finance",
+    "sub_niche": "luxury-lifestyle",
+    "mood": "aspirational",
+    "composition": "wide-luxury",
+    "color_tone": "warm-gold",
+    "ctr_signal": "high",
+    "pattern": "luxury penthouse or mansion interior, warm gold and cream tones, wealth symbol objects clearly visible, aspirational lifestyle staging, premium visual quality, success and affluence visual language"
+  },
+  {
+    "niche": "finance",
+    "sub_niche": "business-failure",
+    "mood": "shocked",
+    "composition": "face-dominant",
+    "color_tone": "dark-serious",
+    "ctr_signal": "high",
+    "pattern": "presenter with genuine shocked concerned expression, dark serious background tones, red warning visual elements, vulnerability and honesty in expression, cautionary tale visual language, raw authenticity"
+  },
+  {
+    "niche": "finance",
+    "sub_niche": "startup-story",
+    "mood": "inspired",
+    "composition": "presenter-facing",
+    "color_tone": "clean-professional",
+    "ctr_signal": "medium",
+    "pattern": "presenter with inspired determined expression, clean modern office or co-working space background, cool professional tones, entrepreneurial energy, journey and story visual feel, aspirational but authentic"
+  },
+
+  {
+    "niche": "reaction",
+    "sub_niche": "shocked-reaction",
+    "mood": "shocked",
+    "composition": "face-dominant",
+    "color_tone": "bold-colorful",
+    "ctr_signal": "high",
+    "pattern": "extreme shocked face taking 70 percent of frame, mouth wide open, hands on cheeks, bold bright colorful background, maximum facial expression, comedic or genuine shock energy, high contrast face"
+  },
+  {
+    "niche": "reaction",
+    "sub_niche": "opinion-piece",
+    "mood": "confident",
+    "composition": "presenter-facing",
+    "color_tone": "clean-bold",
+    "ctr_signal": "medium",
+    "pattern": "presenter with confident assertive expression, clean high contrast background, bold color accent element, direct camera eye contact, strong opinion visual language, credibility and conviction feel"
+  },
+  {
+    "niche": "reaction",
+    "sub_niche": "controversy-reaction",
+    "mood": "concerned",
+    "composition": "face-dominant",
+    "color_tone": "bold-red",
+    "ctr_signal": "high",
+    "pattern": "presenter with deeply concerned or outraged expression, bold red accent elements in background, urgent visual language, dark serious undertones, strong emotional reaction, important issue visual weight"
+  },
+  {
+    "niche": "reaction",
+    "sub_niche": "celebrity-reaction",
+    "mood": "shocked",
+    "composition": "split-panel",
+    "color_tone": "bold-vibrant",
+    "ctr_signal": "high",
+    "pattern": "presenter shocked face on one side, celebrity image on other, bold colorful split design, high contrast compositions on each side, entertainment visual language, strong reaction energy split"
+  },
+  {
+    "niche": "reaction",
+    "sub_niche": "news-commentary",
+    "mood": "serious",
+    "composition": "face-dominant",
+    "color_tone": "clean-news",
+    "ctr_signal": "medium",
+    "pattern": "serious credible presenter expression, clean news broadcast aesthetic, dark professional background, lower third visual element suggestion, journalistic visual language, authority and reliability signal"
+  },
+  {
+    "niche": "reaction",
+    "sub_niche": "movie-show-reaction",
+    "mood": "excited",
+    "composition": "face-dominant",
+    "color_tone": "dark-cinematic",
+    "ctr_signal": "high",
+    "pattern": "presenter with cinematic dramatic expression, dark moody background with film-inspired lighting, movie poster aesthetic elements, deep shadows and highlights, entertainment and drama visual storytelling"
+  },
+  {
+    "niche": "reaction",
+    "sub_niche": "roast-critique",
+    "mood": "amused",
+    "composition": "face-dominant",
+    "color_tone": "bold-colorful",
+    "ctr_signal": "medium",
+    "pattern": "amused smirking presenter expression, playful bold background colors, comedic visual energy, light-hearted but pointed expression, entertaining visual tone, humor and wit visual language"
+  },
+  {
+    "niche": "reaction",
+    "sub_niche": "hot-take",
+    "mood": "confident",
+    "composition": "presenter-facing",
+    "color_tone": "bold-high-contrast",
+    "ctr_signal": "high",
+    "pattern": "presenter with bold confident assertive expression, high contrast bold background, strong opinion visual language, direct eye contact, provocative energy, conversation-starting visual design"
+  },
+  {
+    "niche": "reaction",
+    "sub_niche": "responding-to-comments",
+    "mood": "amused",
+    "composition": "face-dominant",
+    "color_tone": "warm-casual",
+    "ctr_signal": "medium",
+    "pattern": "presenter with amused reading expression, warm casual home background, relatable authentic lighting, community engagement energy, approachable and fun visual tone, genuine creator personality feel"
+  },
+  {
+    "niche": "reaction",
+    "sub_niche": "blind-reaction",
+    "mood": "shocked",
+    "composition": "face-dominant",
+    "color_tone": "vibrant-expressive",
+    "ctr_signal": "high",
+    "pattern": "genuine unfiltered shocked expression, vibrant expressive background, authentic reaction energy, no prior knowledge innocence in expression, high emotional authenticity, relatable discovery moment feel"
+  }
+]

@@ -52,7 +52,21 @@ def analyze_image(image_path: str) -> VisionAnalysis:
         },
     ])
 
-    return model.invoke([message])
+    result = model.invoke([message])
+
+    print("\n" + "="*60)
+    print("DEBUG — Vision Analysis")
+    print("="*60)
+    print(f"  Image     : {image_path}")
+    print(f"  Colors    : {result.colors}")
+    print(f"  Layout    : {result.layout}")
+    print(f"  Text style: {result.text_style}")
+    print(f"  Emotion   : {result.emotion}")
+    print(f"  Objects   : {result.objects}")
+    print(f"  Overall   : {result.overall_description}")
+    print("="*60 + "\n")
+
+    return result
 
 
 # ── Quick test ─────────────────────────────────────────────────────────────

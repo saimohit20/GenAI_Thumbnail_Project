@@ -1,4 +1,5 @@
-from pydantic import BaseModel, Field
+import ast
+from pydantic import BaseModel, Field, field_validator
 from typing import Optional
 from enum import Enum
 
@@ -36,12 +37,34 @@ class VisionAnalysis(BaseModel):
     objects: list[str] = Field(description="Objects visible in the image, e.g. ['person', 'laptop', 'fire explosion']")
     overall_description: str = Field(description="One paragraph describing the full image as a whole")
 
+    @field_validator("objects", mode="before")
+    @classmethod
+    def parse_objects(cls, v):
+        if isinstance(v, list):
+            return v
+        try:
+            parsed = ast.literal_eval(v)
+            if isinstance(parsed, list):
+                return parsed
+        except Exception:
+            pass
+        return [item.strip() for item in str(v).strip("[]").split(",") if item.strip()]
+
 
 # ── 3. RAG Retrieval ───────────────────────────────────────────────────────
-# Output of the RAG Agent — retrieved SD prompt patterns from knowledge base
+# Output of the RAG Agent — retrieved thumbnail design examples from knowledge base
+
+class RetrievedEntry(BaseModel):
+    description: str
+    niche: str
+    sub_niche: str
+    mood: str
+    composition: str
+    color_tone: str
+    objects: list[str]
 
 class RAGResult(BaseModel):
-    retrieved_patterns: list[str] = Field(description="List of relevant Stable Diffusion prompt patterns retrieved from the knowledge base")
+    retrieved_patterns: list[RetrievedEntry] = Field(description="Top matching thumbnail design examples from the knowledge base")
 
 
 # ── 4. Summary Report ─────────────────────────────────────────────────────
@@ -67,16 +90,16 @@ class FinalTitle(BaseModel):
     title: str = Field(description="The approved thumbnail title")
 
 
-# ── 7. Design Brief ───────────────────────────────────────────────────────
-# Output of Design Agent after user approves the design
+# ── 7. Thumbnail Design ───────────────────────────────────────────────────
+# Output of Design Agent — simple readable fields shown to user
 
-class DesignBrief(BaseModel):
-    background: str = Field(description="Background style, e.g. 'dark gradient, cinematic'")
-    color_palette: str = Field(description="Main colors to use, e.g. 'deep blue, gold, white'")
-    layout: str = Field(description="Placement of subject and text, e.g. 'person center-left, text top right'")
-    font_style: str = Field(description="Text style for the title, e.g. 'bold white with black outline'")
-    emotion: str = Field(description="Target mood, e.g. 'dramatic, urgent, exciting'")
-    subject: str = Field(description="Main visual subject, e.g. 'young man with shocked expression'")
+class ThumbnailDesign(BaseModel):
+    title:          str = Field(description="The approved thumbnail title")
+    description:    str = Field(description="One sentence plain English summary of what the thumbnail will look like")
+    background:     str = Field(description="What objects and scene are in the background, e.g. 'Eibsee lake, snow-capped Alps, golden sunset'")
+    title_font:     str = Field(description="Font style in simple terms, e.g. 'Bold white with black outline'")
+    title_position: str = Field(description="Where the title sits, e.g. 'Top left', 'Bottom center'")
+    theme:          str = Field(description="Overall visual mood, e.g. 'Epic, adventurous, warm golden tones'")
 
 
 # ── 8. SD Prompt ──────────────────────────────────────────────────────────

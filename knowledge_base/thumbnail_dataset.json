@@ -1,0 +1,729 @@
+[
+  {
+    "description": "A woman standing at the edge of Eibsee lake with arms spread wide, snow-capped Alps reflected in the turquoise water, golden hour sunlight, bold white title 'ONE DAY AT EIBSEE' at the top, small German flag icon in the bottom corner",
+    "niche": "travel",
+    "sub_niche": "nature-travel",
+    "mood": "adventurous",
+    "composition": "wide-landscape",
+    "color_tone": "warm-golden",
+    "objects": ["woman", "lake", "mountains", "title text", "flag icon"]
+  },
+  {
+    "description": "A couple holding hands on a Santorini rooftop, iconic white-domed blue church in the background, warm sunset sky in orange and pink, bold yellow text 'SANTORINI IN 3 DAYS' overlaid at the bottom",
+    "niche": "travel",
+    "sub_niche": "romantic-travel",
+    "mood": "romantic",
+    "composition": "subject-centered",
+    "color_tone": "warm-sunset",
+    "objects": ["couple", "church dome", "rooftop", "sunset sky", "title text"]
+  },
+  {
+    "description": "A solo backpacker sitting on a cliff overlooking Bali rice terraces at sunset, small in the frame against vast green terraces, worn hiking boots visible, text 'SOLO IN BALI FOR $30/DAY' in bold white at the top",
+    "niche": "travel",
+    "sub_niche": "budget-travel",
+    "mood": "introspective",
+    "composition": "wide-landscape",
+    "color_tone": "lush-green",
+    "objects": ["backpacker", "rice terraces", "cliff", "hiking boots", "title text"]
+  },
+  {
+    "description": "A young man walking through a busy Tokyo street at night, surrounded by towering neon signs in Japanese, motion blur on the crowd, jacket collar up, text 'TOKYO AT MIDNIGHT' glowing in neon pink at the top",
+    "niche": "travel",
+    "sub_niche": "city-exploration",
+    "mood": "excited",
+    "composition": "street-level",
+    "color_tone": "dark-neon",
+    "objects": ["man", "neon signs", "crowd", "street", "title text"]
+  },
+  {
+    "description": "A man leaning out of a safari jeep, giant elephant filling the right half of the frame, Kenyan savanna in the background, dust in the air, bold orange text 'TOO CLOSE' at the top with an exclamation mark",
+    "niche": "travel",
+    "sub_niche": "wildlife-travel",
+    "mood": "shocked",
+    "composition": "split-panel",
+    "color_tone": "earthy-warm",
+    "objects": ["man", "elephant", "jeep", "savanna", "title text"]
+  },
+  {
+    "description": "A woman in a red dress standing in a gondola on Venice canals, old stone bridges in the background, soft morning mist over the water, title 'VENICE HIDDEN GEMS' in elegant white serif font at the bottom",
+    "niche": "travel",
+    "sub_niche": "cultural-travel",
+    "mood": "romantic",
+    "composition": "rule-of-thirds",
+    "color_tone": "muted-warm",
+    "objects": ["woman", "gondola", "canal", "bridge", "mist", "title text"]
+  },
+  {
+    "description": "A hiker with a large backpack standing at the Sun Gate overlooking Machu Picchu, ancient ruins below surrounded by misty green mountains, dramatic clouds, text 'I FINALLY MADE IT' in bold white at the top",
+    "niche": "travel",
+    "sub_niche": "adventure-hiking",
+    "mood": "triumphant",
+    "composition": "wide-landscape",
+    "color_tone": "misty-green",
+    "objects": ["hiker", "backpack", "ruins", "mountains", "clouds", "title text"]
+  },
+  {
+    "description": "A person lying on snow in Iceland staring up at vivid green Northern Lights filling the entire sky, tiny figure against a massive aurora curtain, text 'NORTHERN LIGHTS BUCKET LIST' in small clean white text at the bottom",
+    "niche": "travel",
+    "sub_niche": "nature-travel",
+    "mood": "awe-inspiring",
+    "composition": "overhead-aerial",
+    "color_tone": "dark-green-glow",
+    "objects": ["person", "snow", "aurora", "night sky", "title text"]
+  },
+  {
+    "description": "A woman jumping in front of the Eiffel Tower at golden hour, Paris skyline visible below, yellow and orange sky, scarf flying mid-air, bold white text 'PARIS IN 24 HOURS' at the top with a small French flag",
+    "niche": "travel",
+    "sub_niche": "city-exploration",
+    "mood": "joyful",
+    "composition": "subject-centered",
+    "color_tone": "warm-golden",
+    "objects": ["woman", "Eiffel Tower", "skyline", "scarf", "flag", "title text"]
+  },
+  {
+    "description": "A young backpacker sitting on a bunk bed in a colorful hostel room, map spread open on the lap, passport and coins on the mattress, grinning at camera, text 'EUROPE FOR €500' in bold yellow at the top",
+    "niche": "travel",
+    "sub_niche": "budget-travel",
+    "mood": "curious",
+    "composition": "face-dominant",
+    "color_tone": "warm-casual",
+    "objects": ["backpacker", "bunk bed", "map", "passport", "coins", "title text"]
+  },
+
+  {
+    "description": "A gamer with eyes wide open and jaw dropped staring at the screen, dark room lit only by monitor glow, keyboard and energy drink visible on the desk, bold red text 'I CANT BELIEVE THIS HAPPENED' at the top",
+    "niche": "gaming",
+    "sub_niche": "gameplay-reaction",
+    "mood": "shocked",
+    "composition": "face-dominant",
+    "color_tone": "dark-neon",
+    "objects": ["gamer", "monitor", "keyboard", "energy drink", "title text"]
+  },
+  {
+    "description": "A player character in Elden Ring frozen mid-death animation, giant dragon boss filling the background, health bar at zero, controller thrown visible in the corner, text 'THIS BOSS IS IMPOSSIBLE' in cracked red font",
+    "niche": "gaming",
+    "sub_niche": "challenge-gameplay",
+    "mood": "frustrated",
+    "composition": "action-dynamic",
+    "color_tone": "dark-fantasy",
+    "objects": ["player character", "dragon boss", "health bar", "controller", "title text"]
+  },
+  {
+    "description": "A Fortnite player doing a victory dance on screen, 'VICTORY ROYALE' banner visible, gamer in the corner doing a fist pump in a dark room, neon green and purple lighting, text 'FINALLY GOT THE WIN' in bold white",
+    "niche": "gaming",
+    "sub_niche": "multiplayer-win",
+    "mood": "triumphant",
+    "composition": "face-plus-screen",
+    "color_tone": "dark-neon",
+    "objects": ["game screen", "victory banner", "gamer", "neon lights", "title text"]
+  },
+  {
+    "description": "A terrified gamer face frozen in a scream, hands pressed against cheeks, horror game environment visible on screen behind them, single red light illuminating the face, text 'I QUIT' in dripping horror font at the top",
+    "niche": "gaming",
+    "sub_niche": "horror-game",
+    "mood": "fearful",
+    "composition": "face-dominant",
+    "color_tone": "dark-eerie",
+    "objects": ["gamer face", "horror game screen", "red light", "title text"]
+  },
+  {
+    "description": "A Minecraft player standing in front of an enormous castle build, jaw dropped, builds spanning the entire background in vivid color, pickaxe in hand, bold gold text 'I BUILT THIS IN SURVIVAL MODE' at the top",
+    "niche": "gaming",
+    "sub_niche": "building-game",
+    "mood": "awe-inspiring",
+    "composition": "wide-landscape",
+    "color_tone": "vibrant-saturated",
+    "objects": ["player character", "castle", "pickaxe", "title text"]
+  },
+  {
+    "description": "A speedrunner staring intensely at a screen showing a classic Mario level, large countdown timer visible top right, sweat on forehead, fingers blurred on keyboard, text 'WORLD RECORD ATTEMPT' in urgent yellow at the top",
+    "niche": "gaming",
+    "sub_niche": "speedrun",
+    "mood": "intense",
+    "composition": "face-dominant",
+    "color_tone": "dark-neon",
+    "objects": ["speedrunner", "game screen", "timer", "keyboard", "title text"]
+  },
+  {
+    "description": "Two esports players facing each other in a split panel, team logos on each side, dramatic arena lighting behind each player, bold VS text in the center, scoreboard at the bottom, text 'THE GREATEST MATCH EVER' at the top",
+    "niche": "gaming",
+    "sub_niche": "esports",
+    "mood": "competitive",
+    "composition": "split-panel",
+    "color_tone": "dark-neon",
+    "objects": ["player 1", "player 2", "VS text", "team logos", "scoreboard", "title text"]
+  },
+  {
+    "description": "A Pokemon trainer character on screen with a shiny rare Pokemon appearing in a sparkle animation, player's real face in the corner with mouth wide open and hands in the air, text 'SHINY AFTER 10,000 ENCOUNTERS' in bold white",
+    "niche": "gaming",
+    "sub_niche": "rpg",
+    "mood": "shocked",
+    "composition": "face-plus-screen",
+    "color_tone": "vibrant-bright",
+    "objects": ["game screen", "shiny Pokemon", "player face", "sparkle effect", "title text"]
+  },
+  {
+    "description": "A GTA Online character in a suit standing next to a sports car with cash bags at their feet, explosion in the background, city skyline at night, neon yellow text 'HOW I MADE $10 MILLION IN ONE DAY' at the top",
+    "niche": "gaming",
+    "sub_niche": "open-world",
+    "mood": "excited",
+    "composition": "subject-centered",
+    "color_tone": "dark-neon",
+    "objects": ["character", "sports car", "cash bags", "explosion", "skyline", "title text"]
+  },
+  {
+    "description": "A mobile game interface filling the screen showing a massive clash battle, two armies colliding with explosions, player's excited face in a small circle in the corner, text 'THE BIGGEST BATTLE IN HISTORY' in bold at the top",
+    "niche": "gaming",
+    "sub_niche": "mobile-gaming",
+    "mood": "excited",
+    "composition": "screen-dominant",
+    "color_tone": "vibrant-bright",
+    "objects": ["game screen", "armies", "explosions", "player face", "title text"]
+  },
+
+  {
+    "description": "A young instructor standing at a whiteboard with Python code written on it, pointing at a specific line with a marker, clean classroom background, bold text 'PYTHON FOR BEGINNERS IN 1 HOUR' at the top in blue",
+    "niche": "education",
+    "sub_niche": "programming",
+    "mood": "confident",
+    "composition": "presenter-facing",
+    "color_tone": "clean-professional",
+    "objects": ["instructor", "whiteboard", "code", "marker", "title text"]
+  },
+  {
+    "description": "A split panel showing a messy essay on the left in red with corrections, and a clean polished version on the right in green, bold text 'BEFORE vs AFTER' in the center, arrow pointing from left to right",
+    "niche": "education",
+    "sub_niche": "writing-skills",
+    "mood": "curious",
+    "composition": "before-after-split",
+    "color_tone": "high-contrast",
+    "objects": ["essay left", "corrected essay right", "red marks", "green highlights", "arrow", "title text"]
+  },
+  {
+    "description": "A professor standing in front of a large ancient world map on the wall, pointing at Rome with a long stick, dramatic warm library lighting, text 'WHY ROME REALLY FELL' in aged gold font at the top",
+    "niche": "education",
+    "sub_niche": "history",
+    "mood": "curious",
+    "composition": "presenter-facing",
+    "color_tone": "warm-rich",
+    "objects": ["professor", "ancient map", "pointing stick", "library", "title text"]
+  },
+  {
+    "description": "An organized minimal desk with color-coded notebooks, highlighters in a cup, a clean laptop, and a timer, soft morning window light, text 'THE STUDY METHOD THAT CHANGED EVERYTHING' in clean black font at top",
+    "niche": "education",
+    "sub_niche": "study-skills",
+    "mood": "focused",
+    "composition": "overhead-flat-lay",
+    "color_tone": "calm-minimal",
+    "objects": ["notebooks", "highlighters", "laptop", "timer", "window light", "title text"]
+  },
+  {
+    "description": "A presenter with a dramatically shocked expression pointing at a giant red X on a whiteboard, common grammar mistake written on the board, clean white background, bold red text 'STOP SAYING THIS' at the top",
+    "niche": "education",
+    "sub_niche": "language-learning",
+    "mood": "shocked",
+    "composition": "face-dominant",
+    "color_tone": "bold-red",
+    "objects": ["presenter", "whiteboard", "red X", "grammar text", "title text"]
+  },
+  {
+    "description": "A smiling woman holding a book in five different languages, flags of France Germany Spain Italy and Japan behind her on a wall, bright cheerful room, text 'I LEARNED 5 LANGUAGES IN 2 YEARS' in colorful bold font",
+    "niche": "education",
+    "sub_niche": "language-learning",
+    "mood": "joyful",
+    "composition": "presenter-facing",
+    "color_tone": "vibrant-bright",
+    "objects": ["woman", "book", "flags", "wall", "title text"]
+  },
+  {
+    "description": "A student's hand drawing a colorful mind map on a large blank page, multiple colored pens arranged on the side, coffee cup at the edge, close-up shot, text 'THE ONLY NOTE TAKING SYSTEM YOU NEED' at the top",
+    "niche": "education",
+    "sub_niche": "study-skills",
+    "mood": "focused",
+    "composition": "hands-in-action",
+    "color_tone": "warm-minimal",
+    "objects": ["hand", "mind map", "colored pens", "coffee cup", "title text"]
+  },
+  {
+    "description": "A math teacher looking directly at camera with a confident smirk, complex calculus equation on the blackboard behind them, chalk dust on hands, text 'THIS TOOK ME 10 YEARS TO UNDERSTAND' in white bold at the top",
+    "niche": "education",
+    "sub_niche": "mathematics",
+    "mood": "confident",
+    "composition": "presenter-facing",
+    "color_tone": "clean-dark",
+    "objects": ["teacher", "blackboard", "equation", "chalk", "title text"]
+  },
+  {
+    "description": "A close-up of a human brain illustration in vivid colors with memory connections glowing, a person's eyes visible just below looking up at it in wonder, clean dark background, text 'HOW MEMORY ACTUALLY WORKS' in bright white",
+    "niche": "education",
+    "sub_niche": "science",
+    "mood": "curious",
+    "composition": "diagram-overlay",
+    "color_tone": "dark-vibrant",
+    "objects": ["brain illustration", "glowing connections", "person eyes", "title text"]
+  },
+  {
+    "description": "A young student sitting at a desk looking exhausted with head on hand, clock on wall showing 2am, scattered papers and open books everywhere, dark room, bold text 'STUDYING SMARTER NOT HARDER' in yellow at the top",
+    "niche": "education",
+    "sub_niche": "study-skills",
+    "mood": "concerned",
+    "composition": "rule-of-thirds",
+    "color_tone": "warm-dark",
+    "objects": ["student", "desk", "clock", "papers", "books", "title text"]
+  },
+
+  {
+    "description": "A person's excited face on the left and a brand new iPhone 16 box being opened on the right, clean white background, bright studio lighting, confetti falling, bold text 'IPHONE 16 UNBOXING' in black at the top",
+    "niche": "tech",
+    "sub_niche": "unboxing",
+    "mood": "excited",
+    "composition": "face-plus-product",
+    "color_tone": "clean-white",
+    "objects": ["excited face", "iPhone box", "confetti", "title text"]
+  },
+  {
+    "description": "A MacBook Pro and a budget laptop placed side by side on a clean grey surface, price tags visible beneath each, ruler measuring them, bold VS text between them, text 'IS THE MACBOOK WORTH IT?' at the top",
+    "niche": "tech",
+    "sub_niche": "product-comparison",
+    "mood": "curious",
+    "composition": "side-by-side",
+    "color_tone": "cool-grey",
+    "objects": ["MacBook", "budget laptop", "price tags", "ruler", "VS text", "title text"]
+  },
+  {
+    "description": "A wide shot of a stunning minimal home office at dusk, triple monitor setup glowing, smart lights in warm amber, plant in the corner, city lights visible through window, text 'MY $5000 DREAM SETUP' in clean white font",
+    "niche": "tech",
+    "sub_niche": "setup-tour",
+    "mood": "aspirational",
+    "composition": "wide-room",
+    "color_tone": "warm-ambient",
+    "objects": ["monitors", "smart lights", "plant", "window", "city lights", "title text"]
+  },
+  {
+    "description": "A humanoid robot standing in a futuristic white lab, blue holographic interface floating around it, researcher in lab coat next to it looking up in awe, text 'AI IS CHANGING EVERYTHING' in neon blue at the top",
+    "niche": "tech",
+    "sub_niche": "artificial-intelligence",
+    "mood": "awe-inspiring",
+    "composition": "subject-centered",
+    "color_tone": "dark-neon-blue",
+    "objects": ["robot", "holographic interface", "researcher", "lab", "title text"]
+  },
+  {
+    "description": "A person wearing a Meta Quest 3 VR headset in a living room, arms outstretched interacting with invisible objects, big smile on face, colorful light reflected on the lens, text 'VR IS INSANE IN 2024' in bold at the top",
+    "niche": "tech",
+    "sub_niche": "vr-ar",
+    "mood": "excited",
+    "composition": "subject-centered",
+    "color_tone": "vibrant-mixed",
+    "objects": ["person", "VR headset", "living room", "lens reflection", "title text"]
+  },
+  {
+    "description": "A gaming PC mid-build, hands placing a glowing GPU inside the case, RGB fans spinning, components laid out neatly on the desk, dramatic overhead lighting, text 'BUILDING A PC FOR THE FIRST TIME' in white bold at top",
+    "niche": "tech",
+    "sub_niche": "pc-building",
+    "mood": "focused",
+    "composition": "hands-in-action",
+    "color_tone": "dark-rgb",
+    "objects": ["PC case", "GPU", "RGB fans", "components", "desk", "title text"]
+  },
+  {
+    "description": "A close-up of a phone screen showing a hidden iPhone settings menu that most people don't know about, finger pointing at one specific setting, clean white background, text 'SECRET IPHONE FEATURES' in bold orange at the top",
+    "niche": "tech",
+    "sub_niche": "tips-tricks",
+    "mood": "curious",
+    "composition": "screen-close-up",
+    "color_tone": "clean-bright",
+    "objects": ["phone screen", "settings menu", "finger", "title text"]
+  },
+  {
+    "description": "A presenter with a serious concerned expression looking at camera, dark background with a glowing padlock symbol and red warning icons behind them, text 'YOUR PHONE IS BEING WATCHED' in red bold at the top",
+    "niche": "tech",
+    "sub_niche": "security-privacy",
+    "mood": "concerned",
+    "composition": "face-dominant",
+    "color_tone": "dark-red",
+    "objects": ["presenter", "padlock symbol", "warning icons", "dark background", "title text"]
+  },
+  {
+    "description": "The newest Samsung Galaxy phone laid flat on a pure white surface, camera module close-up showing every lens detail, studio light creating a soft reflection beneath it, text 'GALAXY S24 ULTRA REVIEW' in clean black serif font",
+    "niche": "tech",
+    "sub_niche": "phone-review",
+    "mood": "authoritative",
+    "composition": "product-hero",
+    "color_tone": "clean-minimal",
+    "objects": ["Samsung phone", "camera module", "reflection", "title text"]
+  },
+  {
+    "description": "A person's hands holding two phones running speed tests simultaneously, one labeled WIFI and one labeled 5G, both showing results on screen, clean light background, bold text 'IS 5G ACTUALLY FASTER?' at the top",
+    "niche": "tech",
+    "sub_niche": "connectivity",
+    "mood": "curious",
+    "composition": "hands-in-action",
+    "color_tone": "clean-bright",
+    "objects": ["two phones", "speed test screens", "hands", "WIFI label", "5G label", "title text"]
+  },
+
+  {
+    "description": "A dramatic split panel, left side shows a man with a larger body in grey tones, right side shows the same man with a lean physique in warm vibrant tones, arrow pointing right, bold text '90 DAY TRANSFORMATION' in the center",
+    "niche": "fitness",
+    "sub_niche": "body-transformation",
+    "mood": "shocked",
+    "composition": "before-after-split",
+    "color_tone": "warm-contrast",
+    "objects": ["man before", "man after", "arrow", "title text"]
+  },
+  {
+    "description": "A woman doing a pushup in a bright living room, yoga mat on the floor, dumbbells nearby, morning sunlight through the window, looking directly at the camera with a focused expression, text 'NO GYM NEEDED' in bold at the top",
+    "niche": "fitness",
+    "sub_niche": "home-workout",
+    "mood": "motivated",
+    "composition": "action-dynamic",
+    "color_tone": "warm-bright",
+    "objects": ["woman", "yoga mat", "dumbbells", "window light", "title text"]
+  },
+  {
+    "description": "A marathon runner crossing the finish line tape with arms raised, race number on chest, massive crowd cheering in the background, emotion visible on the runner's face, bold white text 'I FINALLY FINISHED A MARATHON' at the top",
+    "niche": "fitness",
+    "sub_niche": "endurance-running",
+    "mood": "triumphant",
+    "composition": "action-dynamic",
+    "color_tone": "vibrant-outdoor",
+    "objects": ["runner", "finish tape", "race number", "crowd", "title text"]
+  },
+  {
+    "description": "A person in a gym mid-deadlift with a heavily loaded barbell, extreme effort on the face, chalk dust in the air, dramatic lighting from above, spotter visible in the background, bold text '200KG DEADLIFT' in gold at the top",
+    "niche": "fitness",
+    "sub_niche": "strength-training",
+    "mood": "intense",
+    "composition": "athlete-action",
+    "color_tone": "dramatic-dark",
+    "objects": ["person", "barbell", "weight plates", "chalk dust", "spotter", "title text"]
+  },
+  {
+    "description": "A woman in a graceful warrior yoga pose on a wooden deck at sunrise, ocean visible in the background, soft warm light from the horizon, eyes closed in serenity, small text 'MORNING YOGA ROUTINE' in elegant white script at the bottom",
+    "niche": "fitness",
+    "sub_niche": "yoga-mindfulness",
+    "mood": "calm",
+    "composition": "wide-landscape",
+    "color_tone": "soft-warm",
+    "objects": ["woman", "yoga pose", "wooden deck", "ocean", "sunrise", "title text"]
+  },
+  {
+    "description": "Seven color-coded meal prep containers arranged in a row on a clean kitchen counter, each showing a different balanced meal, hands placing the last lid, bright overhead lighting, text 'MEAL PREP FOR THE WHOLE WEEK' in clean black font at the top",
+    "niche": "fitness",
+    "sub_niche": "nutrition",
+    "mood": "organized",
+    "composition": "overhead-flat-lay",
+    "color_tone": "clean-bright",
+    "objects": ["meal containers", "balanced meals", "hands", "kitchen counter", "title text"]
+  },
+  {
+    "description": "A man in athletic shorts under dramatic gym spotlights, visible muscular physique in high contrast side lighting, determined expression staring into the camera, dark moody gym background, bold text 'THE CHEST WORKOUT THAT ACTUALLY WORKS' at the top",
+    "niche": "fitness",
+    "sub_niche": "muscle-building",
+    "mood": "intense",
+    "composition": "close-up-physique",
+    "color_tone": "dramatic-shadow",
+    "objects": ["man", "gym lights", "dark background", "title text"]
+  },
+  {
+    "description": "A runner on a scenic coastal trail at golden hour, ocean cliffs in the background, running shoes close up in the foreground mid-stride, motion blur on the legs, bright sky, text 'THE BEST RUNNING SHOES OF 2024' at the top",
+    "niche": "fitness",
+    "sub_niche": "gear-review",
+    "mood": "energetic",
+    "composition": "action-outdoor",
+    "color_tone": "vibrant-outdoor",
+    "objects": ["runner", "running shoes", "coastal trail", "ocean cliffs", "title text"]
+  },
+  {
+    "description": "A person sitting at a table looking confused at a huge plate of chicken and broccoli on one side, and a small colorful balanced meal on the other, bold red X on the big plate and green check on the small one, text 'YOU ARE EATING WRONG' at the top",
+    "niche": "fitness",
+    "sub_niche": "nutrition",
+    "mood": "curious",
+    "composition": "side-by-side",
+    "color_tone": "high-contrast",
+    "objects": ["person", "large plate", "balanced plate", "red X", "green check", "title text"]
+  },
+  {
+    "description": "A woman waking up at 5am shown by a phone alarm, still in pajamas doing a gentle stretch by the window, dark blue pre-dawn sky outside, warm bedroom lamp on, text '5AM MORNING ROUTINE CHANGED MY LIFE' in warm yellow at the top",
+    "niche": "fitness",
+    "sub_niche": "morning-routine",
+    "mood": "motivated",
+    "composition": "rule-of-thirds",
+    "color_tone": "warm-dark",
+    "objects": ["woman", "phone alarm", "window", "dawn sky", "bedroom lamp", "title text"]
+  },
+
+  {
+    "description": "An extreme close-up of a creamy pasta carbonara in a dark ceramic bowl, steam gently rising, egg yolk being poured in slow motion, fork twirling pasta, dramatic warm side lighting, text 'THE PERFECT CARBONARA' in elegant white font at the bottom",
+    "niche": "cooking",
+    "sub_niche": "italian-cuisine",
+    "mood": "appetizing",
+    "composition": "food-hero",
+    "color_tone": "warm-golden",
+    "objects": ["pasta bowl", "steam", "egg yolk", "fork", "title text"]
+  },
+  {
+    "description": "A man with eyes wide open trying to fit an enormous triple-stacked burger into his mouth, patties and toppings falling out, bold red background, sauce dripping, text 'THE 5 POUND BURGER CHALLENGE' in huge yellow font at the top",
+    "niche": "cooking",
+    "sub_niche": "food-challenge",
+    "mood": "shocked",
+    "composition": "face-dominant",
+    "color_tone": "bold-red",
+    "objects": ["man", "giant burger", "falling toppings", "sauce", "title text"]
+  },
+  {
+    "description": "An overhead flat lay of fresh ingredients for a 5-minute breakfast, avocado sliced, eggs, toast, and herbs arranged artistically on white marble, a small kitchen timer in the corner showing 5:00, text '5 MINUTE BREAKFAST' in clean black font",
+    "niche": "cooking",
+    "sub_niche": "quick-meals",
+    "mood": "fresh",
+    "composition": "overhead-flat-lay",
+    "color_tone": "clean-minimal",
+    "objects": ["avocado", "eggs", "toast", "herbs", "marble surface", "timer", "title text"]
+  },
+  {
+    "description": "An elderly Italian grandmother in an apron rolling pasta dough by hand in a rustic stone kitchen, flour on her hands and apron, sunlight through a small window, warm earthy tones, text 'GRANDMA'S SECRET RECIPE' in warm italic font at the bottom",
+    "niche": "cooking",
+    "sub_niche": "traditional-cooking",
+    "mood": "nostalgic",
+    "composition": "hands-in-action",
+    "color_tone": "warm-rustic",
+    "objects": ["grandmother", "pasta dough", "apron", "flour", "stone kitchen", "sunlight", "title text"]
+  },
+  {
+    "description": "A chef tilting a steaming bowl of rich Japanese ramen toward the camera, chopsticks lifting a nest of noodles, soft-boiled egg sliced in half visible, dark moody restaurant background, text 'THE PERFECT RAMEN FROM SCRATCH' in clean white at the bottom",
+    "niche": "cooking",
+    "sub_niche": "asian-cuisine",
+    "mood": "appetizing",
+    "composition": "food-close-up",
+    "color_tone": "warm-dark",
+    "objects": ["chef", "ramen bowl", "chopsticks", "noodles", "egg", "title text"]
+  },
+  {
+    "description": "Hands stretching homemade pizza dough over a wood-fired oven, visible flames in the background, flour dusting the air, mozzarella and fresh basil on the counter, rustic brick oven, text 'REAL NEAPOLITAN PIZZA AT HOME' in bold red",
+    "niche": "cooking",
+    "sub_niche": "baking",
+    "mood": "joyful",
+    "composition": "hands-in-action",
+    "color_tone": "warm-rustic",
+    "objects": ["hands", "pizza dough", "wood oven", "flames", "mozzarella", "basil", "title text"]
+  },
+  {
+    "description": "A spoon cutting into a warm chocolate lava cake, thick molten chocolate pouring out dramatically in slow motion, dark plate on dark surface, single candle in background for ambiance, text 'MOLTEN LAVA CAKE IN 15 MINUTES' in gold elegant font",
+    "niche": "cooking",
+    "sub_niche": "desserts",
+    "mood": "appetizing",
+    "composition": "food-close-up",
+    "color_tone": "warm-dark",
+    "objects": ["lava cake", "molten chocolate", "spoon", "dark plate", "candle", "title text"]
+  },
+  {
+    "description": "A vibrant Mexico City street food stall, a vendor flipping tacos on a flat iron griddle, colorful market stalls in the background, cilantro and lime on the counter, steam everywhere, text 'BEST STREET FOOD IN MEXICO CITY' in bold white",
+    "niche": "cooking",
+    "sub_niche": "street-food",
+    "mood": "adventurous",
+    "composition": "candid-outdoor",
+    "color_tone": "vibrant-warm",
+    "objects": ["vendor", "taco griddle", "market stalls", "cilantro", "lime", "steam", "title text"]
+  },
+  {
+    "description": "A colorful Korean BBQ spread from above, marinated meats sizzling on a center grill, small bowls of banchan side dishes arranged around it, four friends laughing, tongs in the air, text 'KOREAN BBQ NIGHT AT HOME' in bold at the top",
+    "niche": "cooking",
+    "sub_niche": "asian-cuisine",
+    "mood": "joyful",
+    "composition": "overhead-flat-lay",
+    "color_tone": "vibrant-warm",
+    "objects": ["grill", "marinated meat", "banchan bowls", "friends", "tongs", "title text"]
+  },
+  {
+    "description": "A close-up of hands plating a restaurant-quality steak, pink center visible, sauce being drizzled from a spoon, microgreens arranged on top, dark slate plate, professional kitchen background, text 'RESTAURANT STEAK AT HOME' in clean white",
+    "niche": "cooking",
+    "sub_niche": "meat-cooking",
+    "mood": "appetizing",
+    "composition": "hands-in-action",
+    "color_tone": "warm-dramatic",
+    "objects": ["steak", "hands", "sauce spoon", "microgreens", "slate plate", "title text"]
+  },
+
+  {
+    "description": "A young man in business casual sitting at a desk with a laptop showing a rising stock graph, confident smirk at the camera, city skyline visible through a large window behind him, text 'HOW I MADE $10K PASSIVE INCOME' in gold bold at the top",
+    "niche": "finance",
+    "sub_niche": "passive-income",
+    "mood": "aspirational",
+    "composition": "presenter-facing",
+    "color_tone": "warm-professional",
+    "objects": ["man", "laptop", "stock graph", "city skyline", "title text"]
+  },
+  {
+    "description": "A person's shocked face on the left, a massive red downward stock chart filling the right side of the frame, bold red arrows pointing down, the word CRASH in huge red letters, dark dramatic background, text 'THE CRASH NO ONE SAW COMING'",
+    "niche": "finance",
+    "sub_niche": "stock-market",
+    "mood": "shocked",
+    "composition": "face-plus-chart",
+    "color_tone": "dark-red",
+    "objects": ["shocked face", "stock chart", "red arrows", "CRASH text", "title text"]
+  },
+  {
+    "description": "A stressed young person sitting at a kitchen table surrounded by bills and a calculator, head in hands, empty wallet open on the table, harsh overhead light, bold text 'LIVING ON $1000 A MONTH' in stark white at the top",
+    "niche": "finance",
+    "sub_niche": "budgeting",
+    "mood": "concerned",
+    "composition": "rule-of-thirds",
+    "color_tone": "harsh-neutral",
+    "objects": ["person", "bills", "calculator", "empty wallet", "kitchen table", "title text"]
+  },
+  {
+    "description": "A person in a suit on a luxury penthouse balcony, city skyline at sunrise behind them, coffee cup in hand, watch glinting in the light, text 'MY MILLIONAIRE MORNING ROUTINE' in clean gold serif font at the bottom",
+    "niche": "finance",
+    "sub_niche": "wealth-lifestyle",
+    "mood": "aspirational",
+    "composition": "wide-luxury",
+    "color_tone": "warm-gold",
+    "objects": ["person", "suit", "penthouse balcony", "city skyline", "coffee cup", "watch", "title text"]
+  },
+  {
+    "description": "A confident presenter at a whiteboard with a simple diagram showing how index funds compound over time, clean office background, relaxed smart casual clothing, direct eye contact with camera, text 'INDEX FUNDS EXPLAINED SIMPLY' in blue bold at the top",
+    "niche": "finance",
+    "sub_niche": "investing",
+    "mood": "confident",
+    "composition": "presenter-facing",
+    "color_tone": "clean-professional",
+    "objects": ["presenter", "whiteboard", "compound growth diagram", "title text"]
+  },
+  {
+    "description": "A person working on a laptop at a kitchen table at night, phone showing Shopify sales notifications, a small product package next to the laptop, tired but excited expression, text 'MY SIDE HUSTLE MADE $5K LAST MONTH' in vibrant green bold",
+    "niche": "finance",
+    "sub_niche": "side-hustle",
+    "mood": "motivated",
+    "composition": "face-plus-product",
+    "color_tone": "warm-casual",
+    "objects": ["person", "laptop", "phone", "product package", "kitchen table", "title text"]
+  },
+  {
+    "description": "A large Bitcoin symbol glowing in neon orange against a dark background, a green chart rocketing upward, a person's eyes wide in disbelief in the bottom corner, text 'BITCOIN JUST DID THE IMPOSSIBLE' in neon green at the top",
+    "niche": "finance",
+    "sub_niche": "cryptocurrency",
+    "mood": "excited",
+    "composition": "chart-dominant",
+    "color_tone": "dark-neon-orange",
+    "objects": ["Bitcoin symbol", "green chart", "person eyes", "dark background", "title text"]
+  },
+  {
+    "description": "A fan of five different credit cards held in one hand against a clean white background, reward icons floating above each card, a small calculator showing big savings, text 'CREDIT CARD REWARDS HACK' in bold blue at the top",
+    "niche": "finance",
+    "sub_niche": "credit-cards",
+    "mood": "curious",
+    "composition": "product-hero",
+    "color_tone": "clean-white",
+    "objects": ["credit cards", "reward icons", "calculator", "title text"]
+  },
+  {
+    "description": "A young woman at her desk holding a piggy bank, giant number $50,000 in green behind her, big smile, casual home environment, motivational energy, text 'HOW I SAVED $50K AT AGE 25' in bold green at the top",
+    "niche": "finance",
+    "sub_niche": "saving-money",
+    "mood": "motivated",
+    "composition": "face-dominant",
+    "color_tone": "bold-green",
+    "objects": ["woman", "piggy bank", "$50,000 text", "home background", "title text"]
+  },
+  {
+    "description": "An entrepreneur looking directly at the camera with raw honesty, office in the background empty and closing down, boxes being packed, serious expression, muted desaturated tones, bold text 'I LOST EVERYTHING. HERE IS WHAT I LEARNED' in white at the top",
+    "niche": "finance",
+    "sub_niche": "entrepreneurship",
+    "mood": "emotional",
+    "composition": "face-dominant",
+    "color_tone": "muted-serious",
+    "objects": ["entrepreneur", "empty office", "boxes", "title text"]
+  },
+
+  {
+    "description": "A person with mouth wide open and hands on cheeks watching a phone showing a viral video clip, bold colorful background in yellow and red, text 'I CANNOT BELIEVE THIS IS REAL' in huge white bold font at the top",
+    "niche": "reaction",
+    "sub_niche": "viral-content",
+    "mood": "shocked",
+    "composition": "face-dominant",
+    "color_tone": "bold-yellow-red",
+    "objects": ["person", "phone", "viral clip", "colorful background", "title text"]
+  },
+  {
+    "description": "A creator sitting casually reading printed hate comments from a sheet of paper, barely suppressing a laugh, warm home studio in the background, cozy lighting, text 'READING YOUR HATE COMMENTS' in amused pink font at the top",
+    "niche": "reaction",
+    "sub_niche": "community-engagement",
+    "mood": "amused",
+    "composition": "face-dominant",
+    "color_tone": "warm-casual",
+    "objects": ["creator", "printed comments", "home studio", "title text"]
+  },
+  {
+    "description": "A split panel with a person on the left reacting with disgust and a strange exotic dish on the right, bold colorful background, dramatic facial expression, text 'TRYING FOOD FROM EVERY COUNTRY' in vibrant bold at the top with a globe icon",
+    "niche": "reaction",
+    "sub_niche": "food-reaction",
+    "mood": "shocked",
+    "composition": "split-panel",
+    "color_tone": "bold-vibrant",
+    "objects": ["person", "exotic dish", "globe icon", "title text"]
+  },
+  {
+    "description": "A creator watching their old video on a laptop on the right, while their current self on the left covers their face in embarrassment, split screen effect, home setting, text 'REACTING TO MY FIRST YOUTUBE VIDEO' in cringe-font bold at the top",
+    "niche": "reaction",
+    "sub_niche": "creator-nostalgia",
+    "mood": "amused",
+    "composition": "split-panel",
+    "color_tone": "warm-casual",
+    "objects": ["current creator", "old video on laptop", "split screen", "title text"]
+  },
+  {
+    "description": "A person wearing large headphones with eyes closed and hands pressed together, clearly emotionally moved, a classical music vinyl record visible on a turntable beside them, soft warm lighting, text 'FIRST TIME HEARING BEETHOVEN' in elegant serif font",
+    "niche": "reaction",
+    "sub_niche": "music-reaction",
+    "mood": "emotional",
+    "composition": "face-dominant",
+    "color_tone": "warm-soft",
+    "objects": ["person", "headphones", "vinyl record", "turntable", "title text"]
+  },
+  {
+    "description": "Two Americans sitting at a table with strange European foods in front of them, one sniffing a piece of cheese with a horrified expression, the other staring at a blood sausage, bold colorful background, text 'AMERICANS TRY GERMAN FOOD' at the top",
+    "niche": "reaction",
+    "sub_niche": "cultural-reaction",
+    "mood": "shocked",
+    "composition": "split-panel",
+    "color_tone": "bold-colorful",
+    "objects": ["two people", "European foods", "cheese", "blood sausage", "title text"]
+  },
+  {
+    "description": "A content creator visibly emotional with teary eyes holding up a piece of fan art drawing that resembles them, warm studio lighting, framed prints of fan art on the wall in the background, text 'YOUR FAN ART MADE ME CRY' in soft white at the top",
+    "niche": "reaction",
+    "sub_niche": "fan-interaction",
+    "mood": "emotional",
+    "composition": "face-dominant",
+    "color_tone": "warm-soft",
+    "objects": ["creator", "fan art drawing", "framed prints", "title text"]
+  },
+  {
+    "description": "A creator and their elderly parents sitting on a couch together watching a laptop screen, parents with wide eyes and confused expressions, creator laughing beside them, cozy living room, text 'MY PARENTS WATCH MY YOUTUBE FOR THE FIRST TIME' in bold",
+    "niche": "reaction",
+    "sub_niche": "family-reaction",
+    "mood": "joyful",
+    "composition": "group-candid",
+    "color_tone": "warm-cozy",
+    "objects": ["creator", "parents", "laptop", "couch", "living room", "title text"]
+  },
+  {
+    "description": "A person sitting in a dark room with only a laptop screen illuminating their terrified face, horror movie playing on screen behind them, half-eaten popcorn bowl on the lap, blanket pulled up to the chin, text 'SCARIEST MOVIE EVER MADE' in dripping red font",
+    "niche": "reaction",
+    "sub_niche": "movie-reaction",
+    "mood": "fearful",
+    "composition": "face-dominant",
+    "color_tone": "dark-eerie",
+    "objects": ["person", "laptop screen", "horror movie", "popcorn bowl", "blanket", "title text"]
+  },
+  {
+    "description": "A creator with a bold confident expression pointing directly at the camera with one hand, bright high contrast background split in two bold colors, large bold text behind them saying THE TRUTH, text 'NOBODY WANTS TO HEAR THIS' in stark white at the top",
+    "niche": "reaction",
+    "sub_niche": "opinion-commentary",
+    "mood": "confident",
+    "composition": "presenter-facing",
+    "color_tone": "bold-high-contrast",
+    "objects": ["creator", "pointing gesture", "split background", "THE TRUTH text", "title text"]
+  }
+]
