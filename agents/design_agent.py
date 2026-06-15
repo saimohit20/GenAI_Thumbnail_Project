@@ -19,9 +19,10 @@ def _propose_design(
     title: FinalTitle,
     summary: SummaryReport,
     feedback: str = "",
+    llm_provider: str = "ollama",
 ) -> ThumbnailDesign:
 
-    llm = get_llm(structured_output=ThumbnailDesign, temperature=0.7)
+    llm = get_llm(structured_output=ThumbnailDesign, temperature=0.7, provider=llm_provider)
 
     user_message = f"""Video description: {video_description}
 Approved title: {title.title}

@@ -12,20 +12,18 @@ load_dotenv()
 
 
 
-def get_llm(structured_output=None, temperature: float = 0.7):
+def get_llm(structured_output=None, temperature: float = 0.7, provider: str = "ollama"):
     """
-    Returns Gemini as the primary LLM.
-    Falls back to Ollama if GEMINI_API_KEY is not set.
+    Returns the LLM for the given provider.
 
+    provider: "ollama" (default, uses Qwen) or "gemini"
     temperature: 0.0 = deterministic, 1.0 = creative/varied (default 0.7)
     structured_output: pass a Pydantic class to get validated responses.
     """
-    api_key = os.getenv("GEMINI_API_KEY")
-
-    if api_key and api_key != "your_gemini_api_key_here":
+    if provider == "gemini":
         llm = ChatGoogleGenerativeAI(
             model=os.getenv("GEMINI_MODEL"),
-            google_api_key=api_key,
+            google_api_key=os.getenv("GEMINI_API_KEY"),
             temperature=temperature,
         )
         print("[LLM] Using Gemini")
@@ -35,7 +33,7 @@ def get_llm(structured_output=None, temperature: float = 0.7):
             base_url=os.getenv("OLLAMA_BASE_URL"),
             temperature=temperature,
         )
-        print("[LLM] Using Ollama (fallback)")
+        print("[LLM] Using Ollama (Qwen)")
 
     if structured_output:
         return llm.with_structured_output(structured_output)

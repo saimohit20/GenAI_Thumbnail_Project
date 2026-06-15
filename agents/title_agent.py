@@ -19,6 +19,7 @@ def _propose_titles(
     summary: SummaryReport,
     previous_titles: list[str] = [],
     feedback: str = "",
+    llm_provider: str = "ollama",
 ) -> TitleProposal:
     """Ask the LLM to generate 5 title options based on context and optional user feedback."""
 
@@ -43,7 +44,7 @@ def _propose_titles(
     print("="*60 + "\n")
     # ───────────────────────────────────────────────────────────────────────
 
-    llm = get_llm(structured_output=TitleProposal, temperature=0.9)
+    llm = get_llm(structured_output=TitleProposal, temperature=0.9, provider=llm_provider)
 
     user_message = f"""Video description: {video_description}
 

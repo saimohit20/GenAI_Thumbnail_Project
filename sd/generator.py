@@ -17,12 +17,13 @@ OUTPUT_DIR.mkdir(exist_ok=True)
 
 
 
-def generate_thumbnail(positive_prompt: str, negative_prompt: str) -> Path:
+def generate_thumbnail(positive_prompt: str, negative_prompt: str, model_name: str = None) -> Path:
     """
     Send a prompt to AUTOMATIC1111 Stable Diffusion API.
     Saves the generated image to outputs/ and returns the file path.
     """
     sd_url = os.getenv("SD_API_URL", "http://localhost:7860")
+    sd_model = model_name or os.getenv("SD_MODEL", "sd_xl_base_1.0.safetensors")
 
     payload = {
         "prompt": positive_prompt,
@@ -30,8 +31,11 @@ def generate_thumbnail(positive_prompt: str, negative_prompt: str) -> Path:
         "width": 1280,
         "height": 720,
         "steps": 25,
-        "cfg_scale": 7,
-        "sampler_name": "Euler a",
+        "cfg_scale": 6,
+        "sampler_name": "DPM++ 2M Karras",
+        "override_settings": {
+            "sd_model_checkpoint": sd_model,
+        },
     }
 
     print(f"\nSending prompt to Stable Diffusion at {sd_url}...")

@@ -8,49 +8,51 @@ sys.path.append(str(Path(__file__).parent.parent))
 
 from dotenv import load_dotenv
 from langchain_google_genai import ChatGoogleGenerativeAI
+from langchain_ollama import ChatOllama
 from langchain_core.messages import HumanMessage
 
 from models import VisionAnalysis
 
 load_dotenv()
 
+VISION_PROMPT = (
+    "You are analyzing a YouTube thumbnail. "
+    "Extract the following from the image:\n"
+    "- colors: dominant colors and contrast style\n"
+    "- layout: how elements are arranged\n"
+    "- text_style: font weight, size, placement\n"
+    "- emotion: overall mood or energy\n"
+    "- objects: list of visible objects or subjects\n"
+    "- overall_description: one paragraph describing the full image"
+)
+
 
 def _image_to_base64(image_path: str) -> str:
-    """Read an image file and return it as a base64 string."""
     return base64.b64encode(Path(image_path).read_bytes()).decode("utf-8")
 
 
-def analyze_image(image_path: str) -> VisionAnalysis:
+def analyze_image(image_path: str, vision_provider: str = "ollama") -> VisionAnalysis:
     """
-    Send a reference thumbnail to Gemini Vision.
-    Returns a VisionAnalysis with colors, layout, text style, emotion, objects, and description.
+    Analyze a reference thumbnail image.
+    vision_provider: "ollama" (Qwen-VL local) or "gemini"
     """
-    model = ChatGoogleGenerativeAI(
-        model=os.getenv("GEMINI_MODEL"),
-        google_api_key=os.getenv("GEMINI_API_KEY"),
-    ).with_structured_output(VisionAnalysis)
-
     image_data = _image_to_base64(image_path)
 
     message = HumanMessage(content=[
-        {
-            "type": "text",
-            "text": (
-                "You are analyzing a YouTube thumbnail. "
-                "Extract the following from the image:\n"
-                "- colors: dominant colors and contrast style\n"
-                "- layout: how elements are arranged\n"
-                "- text_style: font weight, size, placement\n"
-                "- emotion: overall mood or energy\n"
-                "- objects: list of visible objects or subjects\n"
-                "- overall_description: one paragraph describing the full image"
-            ),
-        },
-        {
-            "type": "image_url",
-            "image_url": {"url": f"data:image/jpeg;base64,{image_data}"},
-        },
+        {"type": "text", "text": VISION_PROMPT},
+        {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{image_data}"}},
     ])
+
+    if vision_provider == "gemini":
+        model = ChatGoogleGenerativeAI(
+            model=os.getenv("GEMINI_MODEL"),
+            google_api_key=os.getenv("GEMINI_API_KEY"),
+        ).with_structured_output(VisionAnalysis)
+    else:
+        model = ChatOllama(
+            model=os.getenv("OLLAMA_VISION_MODEL", "qwen3-vl:8b"),
+            base_url=os.getenv("OLLAMA_BASE_URL"),
+        ).with_structured_output(VisionAnalysis)
 
     result = model.invoke([message])
 

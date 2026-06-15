@@ -25,7 +25,7 @@ st.set_page_config(
     page_title="AI Thumbnail Generator",
     page_icon="🎬",
     layout="centered",
-    initial_sidebar_state="collapsed",
+    initial_sidebar_state="expanded",
 )
 
 
@@ -128,10 +128,47 @@ def init_state():
         "design_brief": None,
         "sd_prompt": None,
         "output_image_path": None,
+        "llm_provider": "ollama",
+        "vision_provider": "ollama",
+        "image_model": "sd_xl_base_1.0.safetensors",
     }
     for key, value in defaults.items():
         if key not in st.session_state:
             st.session_state[key] = value
+
+
+def show_sidebar():
+    with st.sidebar:
+        st.markdown("### ⚙️ Model Config")
+        st.divider()
+
+        llm_choice = st.selectbox(
+            "LLM Model",
+            options=["Qwen (Local)", "Gemini"],
+            index=0,
+        )
+        st.session_state.llm_provider = "ollama" if llm_choice == "Qwen (Local)" else "gemini"
+
+        st.divider()
+
+        vision_choice = st.selectbox(
+            "Vision Analysis",
+            options=["Qwen-VL (Local)", "Gemini Vision"],
+            index=0,
+        )
+        st.session_state.vision_provider = "ollama" if vision_choice == "Qwen-VL (Local)" else "gemini"
+
+        st.divider()
+
+        image_choice = st.selectbox(
+            "Image Generation",
+            options=["SDXL", "SD 1.5"],
+            index=0,
+        )
+        st.session_state.image_model = (
+            "sd_xl_base_1.0.safetensors" if image_choice == "SDXL"
+            else "v1-5-pruned-emaonly.safetensors"
+        )
 
 
 # ── Progress bar ───────────────────────────────────────────────────────────
@@ -320,12 +357,13 @@ def show_reference():
 
 def _run_analysis():
     # Read session state before entering threads — st.session_state is not thread-safe
-    image_path  = st.session_state.reference_image_path
-    description = st.session_state.video_description
+    image_path       = st.session_state.reference_image_path
+    description      = st.session_state.video_description
+    vision_provider  = st.session_state.vision_provider
 
     with st.spinner("Analyzing reference and retrieving design patterns..."):
         if image_path:
-            vision_result = analyze_image(image_path)
+            vision_result = analyze_image(image_path, vision_provider=vision_provider)
         else:
             print("\n" + "="*60)
             print("DEBUG — Vision Analysis")
@@ -360,6 +398,7 @@ def show_title():
                 summary=st.session_state.summary_report,
                 previous_titles=[],
                 feedback="",
+                llm_provider=st.session_state.llm_provider,
             )
         st.session_state.all_previous_titles = []
         st.session_state["_regen_count"] = 0
@@ -395,6 +434,7 @@ def show_title():
                     summary=st.session_state.summary_report,
                     previous_titles=previous,
                     feedback=feedback,
+                    llm_provider=st.session_state.llm_provider,
                 )
                 st.session_state["_regen_count"] = regen_count + 1
                 st.session_state["_selected_title"] = None
@@ -429,6 +469,7 @@ def show_design():
                 video_description=st.session_state.video_description,
                 title=st.session_state.final_title,
                 summary=st.session_state.summary_report,
+                llm_provider=st.session_state.llm_provider,
             )
         st.session_state["_design_approved"] = False
         st.session_state["_design_revisions"] = 0
@@ -494,6 +535,7 @@ def show_design():
                         title=st.session_state.final_title,
                         summary=st.session_state.summary_report,
                         feedback=feedback,
+                        llm_provider=st.session_state.llm_provider,
                     )
                 st.session_state["_design_revisions"] = revisions + 1
                 st.session_state["_show_design_feedback"] = False
@@ -532,6 +574,7 @@ def show_done():
                 design=st.session_state.design_brief,
                 rag=st.session_state.rag_result,
                 vision=st.session_state.vision_analysis,
+                llm_provider=st.session_state.llm_provider,
             )
             st.session_state.sd_prompt = sd_prompt
 
@@ -539,6 +582,7 @@ def show_done():
                 output_path = generate_thumbnail(
                     positive_prompt=sd_prompt.positive,
                     negative_prompt=sd_prompt.negative,
+                    model_name=st.session_state.image_model,
                 )
                 st.session_state.output_image_path = str(output_path)
             except Exception as e:
@@ -598,6 +642,7 @@ def show_done():
 # ── Router ─────────────────────────────────────────────────────────────────
 
 init_state()
+show_sidebar()
 show_progress()
 st.divider()
 

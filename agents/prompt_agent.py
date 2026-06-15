@@ -9,14 +9,15 @@ from models.schemas import ThumbnailDesign
 from utils.llm import get_llm
 
 
-SYSTEM_PROMPT = """You are an expert at writing Stable Diffusion prompts for YouTube thumbnails.
+SYSTEM_PROMPT = """You are an expert at writing Stable Diffusion XL prompts for YouTube thumbnails.
 
-Translate the thumbnail design brief into an optimized Stable Diffusion prompt.
+Translate the thumbnail design brief into an optimized SDXL prompt.
 
 Rules:
-- Positive prompt: comma-separated SD keywords, visual descriptors, quality tags
+- Positive prompt: natural descriptive language, vivid scene description, lighting, mood, composition
+- Do NOT use SD 1.5 quality tags like "masterpiece", "best quality", "8k" — SDXL does not need them
 - Include the title text in the prompt using: text "{title}", bold font, positioned as specified
-- Negative prompt: things to avoid (blurry, bad anatomy, low quality, ugly, deformed)
+- Negative prompt: things to avoid (blurry, bad anatomy, low quality, ugly, deformed, watermark)
 - Keep positive prompt under 100 words
 """
 
@@ -27,9 +28,10 @@ def run_prompt_agent(
     design: ThumbnailDesign,
     rag: RAGResult,
     vision: VisionAnalysis,
+    llm_provider: str = "ollama",
 ) -> SDPrompt:
 
-    llm = get_llm(structured_output=SDPrompt, temperature=0.5)
+    llm = get_llm(structured_output=SDPrompt, temperature=0.5, provider=llm_provider)
 
     user_message = f"""Video description: {video_description}
 
